@@ -81,7 +81,3 @@ This Flask app deploys as-is to **Render**:
 5. Render auto-detects the Python environment and serves on the assigned port —
    Flask's `app.run(port=5000)` line is only used for local development.
 
-If you'd rather split the frontend onto Netlify (matching your other
-projects' Flask/SQLite backend + Netlify frontend pattern), the current
-`templates/index.html` would need to become a static frontend calling the
-`/predict` endpoint over CORS — let me know if you want that version instead.
