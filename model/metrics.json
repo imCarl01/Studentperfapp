@@ -1,0 +1,42 @@
+{
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 94.28,
+      "precision": 94.29,
+      "recall": 94.28,
+      "f1_score": 94.29
+    },
+    "Decision Tree": {
+      "accuracy": 94.07,
+      "precision": 94.08,
+      "recall": 94.07,
+      "f1_score": 94.08
+    },
+    "Random Forest": {
+      "accuracy": 94.26,
+      "precision": 94.28,
+      "recall": 94.26,
+      "f1_score": 94.26,
+      "cv_mean_accuracy": 94.17,
+      "cv_std": 0.26
+    }
+  },
+  "best_model": "Random Forest",
+  "feature_importances": {
+    "weekly_self_study_hours": 0.0782,
+    "attendance_percentage": 0.1627,
+    "class_participation": 0.0129,
+    "total_score": 0.7462
+  },
+  "features": [
+    "weekly_self_study_hours",
+    "attendance_percentage",
+    "class_participation",
+    "total_score"
+  ],
+  "timings_seconds": {
+    "Logistic Regression": 0.01,
+    "Decision Tree": 0.017,
+    "Random Forest": 0.788
+  }
+}
